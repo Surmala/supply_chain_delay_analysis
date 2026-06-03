@@ -1,7 +1,8 @@
-# supply_chain_delay & Performance Analysis
+# Supply_chain_delay & Performance Analysis
 A end- to - end data analytics project analyzing supply chain operational performance -covering delivery delay,SLA breaches ,revenue at risk and category -level-on-time rates -using Dataco Supply chain Dataset
 
-Dataset link:
+Dataset link: https://www.kaggle.com/code/cheukhangtse/dataco-supply-chain-analysis
+
 ## Project Structure
 ``` supply chain analysis /
 - supplychain.ipynb  -(EDA and data cleaning)
@@ -48,10 +49,28 @@ Dataset link:
 - **Avg Delay Days** -by shipping mode and product category
 ---
 
- ## planned Nest steps
+ ## planned Next steps
  ### Phase 3-SQL layer
  - load `Supply_chain_cleaned.csv` into a relational database (Mysql)
  - Run `sql_create_tables` to create schema
  - Write analytical queries :late order rates by region ,category,shipping mode ,revenue at risk breakswon, monthly SLA breach trends.
+
+ ### Phase 4 -Advanced Analytics
+ - **Root Cause Segmentation**- identify which combination of region +category+ shipping mode drives the most SLA breaches
+ - **Cohort analysis**- compare delivery performance across time periods (like are things worsening or improving)
+ - **Customer-level impact**- flag customers repeatedly receiving late orders(churn-risk)
+
+
+ ### Phase 5: Power BI dashboard
+ 
+ - Connect Power BI to cleaned csv or SQL database
+ - Build stakeholder -ready dashboard with:
+      - KPI cards :On time Rate % ,SLA breach & Revenue at Risk
+      - Delivery performance by shipping mode and category
+      - Regional heatmap of delay hotspots
+      - Monthly trend line with drill-down
+   
+   
+ 
 
 
